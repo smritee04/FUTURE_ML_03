@@ -1,0 +1,13 @@
+# Ignore ALL environment folders
+.venv/
+nlp_env/
+venv/
+env/
+
+# Ignore Jupyter temp files
+.ipynb_checkpoints/
+__pycache__/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
